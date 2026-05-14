@@ -1,0 +1,197 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# Secrets
+secrets/
+keys/
+*.pem
+*.key
+*.crt
+
+# =========================
+# Logs & Runtime
+# =========================
+logs/
+*.log
+*.out
+*.err
+
+# LangSmith / tracing logs
+.traces/
+.langsmith/
+
+# =========================
+# LLM / Agent Outputs
+# =========================
+outputs/
+responses/
+generated/
+artifacts/
+sessions/
+memory/
+
+# Chat histories
+chat_history/
+conversations/
+
+# =========================
+# Vector Databases
+# =========================
+
+# ChromaDB
+chroma/
+chromadb/
+
+# FAISS
+faiss_index/
+*.faiss
+
+# LanceDB
+.lancedb/
+
+# Weaviate local
+weaviate_data/
+
+# Milvus
+milvus/
+
+# Pinecone local cache
+pinecone_cache/
+
+# Qdrant
+qdrant_storage/
+
+# Embedding caches
+embeddings/
+embedding_cache/
+
+# =========================
+# Model Files
+# =========================
+models/
+checkpoints/
+weights/
+*.ckpt
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# HuggingFace cache
+.cache/huggingface/
+.huggingface/
+
+# =========================
+# LangChain / LangGraph
+# =========================
+.langgraph/
+.langchain/
+
+# Temporary graph states
+state/
+workflow_state/
+
+# =========================
+# MCP (Model Context Protocol)
+# =========================
+mcp_logs/
+mcp_cache/
+mcp_sessions/
+
+# MCP configs with secrets
+mcp.config.json
+mcp_secrets.json
+
+# =========================
+# Databases
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# Redis dump
+dump.rdb
+
+# =========================
+# Node.js (frontend / MCP tools)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Next.js / React
+.next/
+out/
+
+# =========================
+# Docker
+# =========================
+.docker/
+docker-compose.override.yml
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Streamlit / Gradio
+# =========================
+.streamlit/secrets.toml
+gradio_cached_examples/
+
+# =========================
+# Deployment
+# =========================
+.vercel/
+.netlify/
+.cache/
+
+# =========================
+# Temporary Files
+# =========================
+tmp/
+temp/
+*.tmp
